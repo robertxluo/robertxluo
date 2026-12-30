@@ -1,28 +1,26 @@
-## Hey there! I'm Robert <img src="wave.gif" width="30px">
+## Hey, I'm Robert 👋
 
-Based in Los Angeles, I'm a passionate software engineer dedicated to crafting high-quality software solutions with aesthetically pleasing user interfaces. My expertise lies in developing robust web applications using JavaScript and TypeScript, with a particular focus on leveraging the capabilities of React and Next.js to deliver outstanding digital experiences.
+I'm a senior full-stack engineer based in Los Angeles with 7+ years of experience building web applications, from federal healthcare platforms to AI-enabled products.
 
-<!--
-<a href="#">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=robertxluo&show_icons=true&theme=algolia" />
-</a>
--->
+I got my start making Myspace layouts for friends. Apparently, I'm still customizing profile pages.
 
-<a href="#">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=robertxluo&layout=compact&show_icons=true&theme=algolia&count_private=true&langs_count=8" />
-</a>
+I work primarily with **React, Next.js, and TypeScript**, and I especially love the intersection of design and engineering.
 
-<!--
-**robertxluo/robertxluo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Things I've built
 
-Here are some ideas to get you started:
+**[Cat Scout](https://catscout.app)** · [Source code](https://github.com/robertxluo/catsafe-plants)<br>
+A plant safety directory for cat owners. I built a safeguard that displays an unknown rating whenever a plant's safety claim lacks verified evidence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Notesmaxxing](https://notesmaxxing.com)**<br>
+A workspace for developers to capture, organize, and rediscover code snippets and technical notes. I built everything from the editor and AI tools to authentication and billing.
+
+**[Made of Minutes](https://madeofminutes.com)**<br>
+A practice tracker that makes it easy to see how small sessions add up over time. Progress stays in your browser, with no account required.
+
+### Beyond the keyboard
+
+I'm usually reading sci-fi, playing guitar, hiking, or gaming.
+
+I'm open to full-time engineering roles and consulting projects.
+
+[Portfolio](https://robertluo.dev) · [LinkedIn](https://www.linkedin.com/in/rluo/) · [Email](mailto:robertluo.dev@gmail.com)
