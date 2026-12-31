@@ -1,4 +1,4 @@
-## Hey, I'm Robert 👋
+## Hey, I'm Robert <img src="wave.gif" width="30" alt="Waving hand">
 
 I'm a senior full-stack engineer based in Los Angeles with 7+ years of experience building web applications, from federal healthcare platforms to AI-enabled products.
 
