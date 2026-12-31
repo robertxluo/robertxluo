@@ -19,7 +19,7 @@ A practice tracker that makes it easy to see how small sessions add up over time
 
 ### Beyond the keyboard
 
-I'm usually reading sci-fi, playing guitar, hiking, or gaming.
+I'm usually reading sci-fi, playing chess, playing guitar, hiking, and gaming.
 
 I'm open to full-time engineering roles and consulting projects.
 
